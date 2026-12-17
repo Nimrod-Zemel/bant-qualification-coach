@@ -1,0 +1,3 @@
+{
+  "money.py::quantize::1 -> 2": "Only the exponent of the number handed to quantize is used, and it is the same."
+}

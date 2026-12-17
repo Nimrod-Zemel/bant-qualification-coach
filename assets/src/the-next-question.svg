@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0E1830"/><stop offset="1" stop-color="#18284D"/>
+  </linearGradient>
+  <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+    <path d="M1 1 L11 6 L1 11" fill="none" stroke="#F7F4EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+</defs>
+<rect width="1600" height="400" fill="url(#bg)"/>
+<rect x="96" y="44" width="690" height="280" rx="18" fill="#F7F4EC" fill-opacity="0.06" stroke="#F7F4EC" stroke-opacity="0.55" stroke-width="2"/>
+<text x="126" y="88" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">still open</text>
+<circle cx="142" cy="132" r="15" fill="#F2B134" fill-opacity="1.0"/>
+<text x="142" y="139" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">?</text>
+<text x="172" y="139" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="500" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">how new solutions get approved there</text>
+<text x="756" y="139" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#93A3C4" fill-opacity="1.0" text-anchor="end" letter-spacing="0">budget</text>
+<circle cx="142" cy="182" r="15" fill="#F2B134" fill-opacity="1.0"/>
+<text x="142" y="189" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">?</text>
+<text x="172" y="189" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="500" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">who else is involved in the decision</text>
+<text x="756" y="189" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#93A3C4" fill-opacity="1.0" text-anchor="end" letter-spacing="0">authority</text>
+<circle cx="142" cy="232" r="15" fill="#F2B134" fill-opacity="1.0"/>
+<text x="142" y="239" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">?</text>
+<text x="172" y="239" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="500" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">why now, and what the trigger is</text>
+<text x="756" y="239" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#93A3C4" fill-opacity="1.0" text-anchor="end" letter-spacing="0">timeline</text>
+<circle cx="142" cy="282" r="15" fill="#E5534B" fill-opacity="1.0"/>
+<path d="M137 277 l10 10 M147 277 l-10 10" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+<text x="172" y="289" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="500" fill="#F7F4EC" fill-opacity="0.6" text-anchor="start" letter-spacing="0">an approved procurement budget</text>
+<text x="756" y="289" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#93A3C4" fill-opacity="1.0" text-anchor="end" letter-spacing="0">answered no</text>
+<text x="441" y="362" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#93A3C4" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">what is missing, and what was already answered</text>
+<rect x="846" y="44" width="686" height="280" rx="18" fill="#F7F4EC" fill-opacity="0.06" stroke="#F7F4EC" stroke-opacity="0.55" stroke-width="2"/>
+<text x="876" y="88" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">the next question</text>
+<rect x="1310" y="62" width="196" height="36" rx="18" fill="#3FB27F" fill-opacity="0.16" stroke="#3FB27F" stroke-width="2"/>
+<text x="1408.0" y="86" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#F7F4EC" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">from the guide's bank</text>
+<text x="876" y="150" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="500" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">“How do new technology solutions</text>
+<text x="876" y="184" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="500" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">usually get approved at your company?”</text>
+<circle cx="892" cy="262" r="15" fill="#E5534B" fill-opacity="1.0"/>
+<path d="M887 257 l10 10 M897 257 l-10 10" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+<text x="922" y="269" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#F7F4EC" fill-opacity="0.6" text-anchor="start" letter-spacing="0">“What's your budget?”</text>
+<text x="1502" y="269" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#93A3C4" fill-opacity="1.0" text-anchor="end" letter-spacing="0">the guide says not to ask</text>
+<text x="1189" y="362" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#93A3C4" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">one question, from the lowest letter up</text>
+</svg>

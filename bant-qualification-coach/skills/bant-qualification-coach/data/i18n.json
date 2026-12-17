@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "strings": {
+    "finding.need_gate": {
+      "he": "הסכום גבוה ({total}), אבל הצורך עומד על {need}: הכאב עוד לא נשמע מהלקוח עצמו. לכן ההמלצה אינה לקדם בשלב הזה.",
+      "en": "The total is high ({total}), but need stands at {need}: the pain has not been heard from the customer yet. So the recommendation is not to move forward at this point."
+    },
+    "finding.nothing_recorded": {
+      "he": "עוד לא נרשמה שום ראיה על הליד הזה. מה הלקוח אמר או עשה עד עכשיו?",
+      "en": "No evidence has been recorded for this lead yet. What has the customer said or done so far?"
+    },
+    "finding.no_confidence": {
+      "he": "מה ציון הביטחון שלך, מ-1 עד 5, שהליד הזה יבשיל להוכחת ערך?",
+      "en": "What is your own confidence, from 1 to 5, that this lead matures into a Proof of Value?"
+    },
+    "finding.optimism_gap": {
+      "he": "ההערכה שלך היא {confidence} מתוך 5, והראיות שנרשמו מגיעות ל-{band} מתוך 5 (סכום {total}). על מה ההערכה שלך נשענת שעוד לא נרשם כאן?",
+      "en": "Your own estimate is {confidence} out of 5, and the recorded evidence reaches {band} out of 5 (a total of {total}). What does your estimate rest on that is not recorded here yet?"
+    },
+    "finding.caution_gap": {
+      "he": "ההערכה שלך ({confidence} מתוך 5) נמוכה ממה שהראיות מראות ({band} מתוך 5, סכום {total}). ייתכן שידוע לך משהו שלא נרשם.",
+      "en": "Your own estimate ({confidence} out of 5) is lower than what the evidence shows ({band} out of 5, a total of {total}). You may know something that was not recorded."
+    },
+    "finding.evidence_stale": {
+      "he": "הראיות החזקות של האותיות האלה ישנות מ-{days} יום: {letters}. הציון לא ירד, אבל כדאי לבדוק אם זה עדיין נכון.",
+      "en": "The strongest evidence for these letters is older than {days} days: {letters}. The score did not drop, but it is worth checking whether it still holds."
+    },
+    "finding.from_memory_only": {
+      "he": "באותיות האלה הציון נשען על דברים שנרשמו מהזיכרון, בלי מקור שנבדק: {letters}.",
+      "en": "For these letters the score rests on things recorded from memory, with no source that was checked: {letters}."
+    },
+    "finding.value_missing": {
+      "he": "הסימן \"{sign}\" יכול להגיע לרמה 3, אבל לא נרשם מה הלקוח נתן. איזה מספר, שם, תאריך או מעשה?",
+      "en": "The sign \"{sign}\" can reach level 3, but what the customer gave was not recorded. Which number, name, date or deed?"
+    },
+    "finding.from_memory": {
+      "he": "הציטוט נרשם בלי מקור לבדוק מולו, ולכן הוא מסומן כזיכרון של המייסד.",
+      "en": "The quote was recorded with no source to check it against, so it is marked as the founder's memory."
+    },
+    "finding.answered_no": {
+      "he": "נרשם שהלקוח ענה בשלילה על \"{sign}\". זו תשובה ולא חור במידע, והמנוע לא יציע לשאול עליה שוב.",
+      "en": "Recorded that the customer answered against \"{sign}\". That is an answer and not a gap, and the engine will not suggest asking it again."
+    },
+    "finding.decision_differs": {
+      "he": "ההחלטה שלך: {decision}. ההמלצה באותו רגע הייתה אחרת: {advice}. שתיהן נרשמו, וההחלטה שלך היא הקובעת.",
+      "en": "Your decision: {decision}. The recommendation at that moment was different: {advice}. Both were recorded, and your decision is the one that stands."
+    },
+    "finding.decision_recorded": {
+      "he": "ההחלטה שלך נרשמה: {decision}.",
+      "en": "Your decision was recorded: {decision}."
+    },
+    "finding.not_a_customer": {
+      "he": "{name} רשום כאן בתור {relation}, ולא בתור לקוח. BANT נועד ללקוחות, ולכן אין ציון.",
+      "en": "{name} is recorded here as: {relation}, and not as a customer. BANT is for customers, so there is no score."
+    },
+    "finding.nothing_to_ask": {
+      "he": "אין כרגע שאלה פתוחה מהבנק: הסימנים שיש להם שאלה כבר נענו, או שהאותיות ברמה העליונה.",
+      "en": "There is no open question from the bank right now: the signs that have a question were answered, or the letters are at the top level."
+    },
+    "finding.do_not_ask": {
+      "he": "הנוסח שואל על התקציב ישירות ({used}). המדריך מציע לשאול איך מאשרים אצלם פתרונות: {instead}",
+      "en": "The wording asks about the budget directly ({used}). The guide suggests asking how solutions get approved there: {instead}"
+    },
+    "doc.card_title": {
+      "he": "כרטיס BANT: {name}",
+      "en": "BANT card: {name}"
+    },
+    "doc.not_scored": {
+      "he": "הליד הזה אינו לקוח, ולכן לא מחושב לו ציון.",
+      "en": "This lead is not a customer, so no score is worked out for it."
+    },
+    "doc.customer_type": {
+      "he": "סוג הלקוח: {type}",
+      "en": "Customer type: {type}"
+    },
+    "doc.score_line": {
+      "he": "הציון: {code}. סכום: {total} מתוך {out_of}.",
+      "en": "Score: {code}. Total: {total} out of {out_of}."
+    },
+    "doc.col_letter": {
+      "he": "אות",
+      "en": "Letter"
+    },
+    "doc.col_level": {
+      "he": "רמה",
+      "en": "Level"
+    },
+    "doc.col_rests": {
+      "he": "על מה זה נשען",
+      "en": "What it rests on"
+    },
+    "doc.col_marks": {
+      "he": "סימון",
+      "en": "Marks"
+    },
+    "doc.nothing": {
+      "he": "אין",
+      "en": "None"
+    },
+    "doc.missing": {
+      "he": "מה חסר",
+      "en": "What is missing"
+    },
+    "doc.missing_line": {
+      "he": "{letter}: {text} (מגיע לרמה {reaches})",
+      "en": "{letter}: {text} (reaches level {reaches})"
+    },
+    "doc.nothing_missing": {
+      "he": "כל הסימנים נענו.",
+      "en": "Every sign was answered."
+    },
+    "doc.against": {
+      "he": "מה הלקוח ענה בשלילה",
+      "en": "What the customer answered against"
+    },
+    "doc.against_line": {
+      "he": "{text}. הלקוח: \"{quote}\"",
+      "en": "{text}. The customer: \"{quote}\""
+    },
+    "doc.against_checked": {
+      "he": "{text}. הלקוח: \"{quote}\". שאלה לבדיקה: {check}",
+      "en": "{text}. The customer: \"{quote}\". A question to check it: {check}"
+    },
+    "doc.next": {
+      "he": "השאלה הבאה",
+      "en": "The next question"
+    },
+    "doc.next_why": {
+      "he": "האות: {letter}. תשובה תראה: {shows}.",
+      "en": "Letter: {letter}. An answer would show: {shows}."
+    },
+    "doc.advice": {
+      "he": "ההמלצה",
+      "en": "The recommendation"
+    },
+    "doc.does_not_see": {
+      "he": "מה המנוע לא רואה",
+      "en": "What the engine does not see"
+    },
+    "doc.counter": {
+      "he": "שאלה אליך: {question}",
+      "en": "A question for you: {question}"
+    },
+    "doc.yours": {
+      "he": "ההערכה וההחלטה שלך",
+      "en": "Your estimate and your decision"
+    },
+    "doc.no_estimate": {
+      "he": "עוד לא נתת ציון ביטחון משלך.",
+      "en": "You have not given your own confidence score yet."
+    },
+    "doc.estimate": {
+      "he": "ההערכה שלך: {confidence} מתוך 5. הראיות שנרשמו: {band} מתוך 5.",
+      "en": "Your estimate: {confidence} out of 5. The recorded evidence: {band} out of 5."
+    },
+    "doc.decision": {
+      "he": "ההחלטה האחרונה שלך: {decision} ({date}).",
+      "en": "Your last decision: {decision} ({date})."
+    },
+    "doc.checked": {
+      "he": "מה נבדק ומה לא",
+      "en": "What was checked and what was not"
+    },
+    "doc.checked_yes": {
+      "he": "חושב בקוד: רמה לכל אות, הסכום, הסימנים הפתוחים, השאלה הבאה וההמלצה. ציטוט שניתן לו מקור נבדק מול המקור.",
+      "en": "Worked out in code: a level for each letter, the total, the open signs, the next question and the recommendation. A quote that was given a source was checked against the source."
+    },
+    "doc.checked_no": {
+      "he": "לא נבדק: אם מה שהלקוח אמר נכון, אם הליד יקנה, ומה שלא נרשם כאן. ההחלטה שלך.",
+      "en": "Not checked: whether what the customer said is true, whether the lead will buy, and anything not recorded here. The decision is yours."
+    },
+    "doc.board_title": {
+      "he": "לוח הלידים לפי BANT",
+      "en": "The leads by BANT"
+    },
+    "doc.col_lead": {
+      "he": "ליד",
+      "en": "Lead"
+    },
+    "doc.col_type": {
+      "he": "סוג",
+      "en": "Type"
+    },
+    "doc.col_code": {
+      "he": "ציון",
+      "en": "Score"
+    },
+    "doc.col_total": {
+      "he": "סכום",
+      "en": "Total"
+    },
+    "doc.col_advice": {
+      "he": "המלצה",
+      "en": "Recommendation"
+    },
+    "doc.col_decision": {
+      "he": "ההחלטה שלך",
+      "en": "Your decision"
+    },
+    "doc.no_leads": {
+      "he": "אין לידים פתוחים שהם לקוחות.",
+      "en": "There are no open leads that are customers."
+    },
+    "doc.board_note": {
+      "he": "הסדר הוא לפי הסכום, וזה סדר לקריאה בלבד. ליד נמוך בטבלה יכול להיות הליד שעוד לא נשאל.",
+      "en": "The order follows the total, and it is an order for reading only. A lead low in the table may be the one that has not been asked yet."
+    },
+    "doc.mark_contradicted": {
+      "he": "הלקוח ענה בשלילה",
+      "en": "answered against"
+    },
+    "doc.mark_stale": {
+      "he": "ראיה ישנה",
+      "en": "old evidence"
+    },
+    "doc.mark_unverified": {
+      "he": "מהזיכרון",
+      "en": "from memory"
+    }
+  }
+}

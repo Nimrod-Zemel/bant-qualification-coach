@@ -1,0 +1,53 @@
+{
+  "skill": "bant-qualification-coach",
+  "origin": "The author's Notion page \"BANT - Sales tactics \\\\ Guide\", read on 30 November 2026 for the bizdev-cbo repository and again on 17 December 2026. The reading copy is the English version on the page.",
+  "reading_copy": "bant-guide.en.md",
+  "sections": [
+    {
+      "heading": "1. Introduction: why BANT matters right now",
+      "status": "reference",
+      "where": [
+        "file:references/method.md"
+      ]
+    },
+    {
+      "heading": "2. What is BANT? (with the Launchpad twist)",
+      "status": "out_of_scope",
+      "note": "By the author's decision of 26 November 2026 the sales guide, by customer type, is the governing version of the four letters. The frame here is taken from it."
+    },
+    {
+      "heading": "3. The question bank: how to ask BANT the right way",
+      "status": "engine",
+      "where": [
+        "table:do_not_ask",
+        "command:check"
+      ],
+      "note": "The question bank itself is taken from the sales guide, the governing version. One line of this section is held here: the question the page says not to ask, and the one it says to ask in its place."
+    },
+    {
+      "heading": "4. Running the call",
+      "status": "out_of_scope",
+      "note": "By the author's decision of 26 November 2026 the sales guide is the governing version. Its chapter 6 is the one held here."
+    },
+    {
+      "heading": "5. After the call: sales call review",
+      "status": "engine",
+      "where": [
+        "table:postmortem",
+        "command:postmortem",
+        "command:confidence",
+        "table:rules.score",
+        "string:finding.optimism_gap"
+      ],
+      "note": "The confidence score of the review, 1 to 5, is the founder's estimate that the engine sets beside the computed total."
+    }
+  ],
+  "verbatim": [
+    {
+      "table": "postmortem",
+      "fields": [
+        "en"
+      ]
+    }
+  ]
+}

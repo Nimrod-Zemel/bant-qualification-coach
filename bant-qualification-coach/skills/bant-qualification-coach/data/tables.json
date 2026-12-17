@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "frame": [
+    {"id": "budget", "letter": "B", "he": "תקציב", "en": "Budget", "enterprise_he": "האם יש תקציב רכש מאושר?", "enterprise_en": "Is there an approved procurement budget?", "sme_he": "האם הכאב מספיק גדול כדי שתקצו משאבים (זמן עובדים, תשומת לב ניהולית, דאטה) לפיילוט? כסף יגיע אחר כך.", "sme_en": "Is the pain big enough for you to allocate resources (people's time, management attention, data) to a pilot? Money comes later."},
+    {"id": "authority", "letter": "A", "he": "סמכות", "en": "Authority", "enterprise_he": "תוכל לעזור לי להבין מי בארגון בסמכותו לאשר התקשרות בסדר גודל הנ\"ל? האם יש וועדה/תהליך פנימי שמורכב ממספר גורמים/בעלי עניין?", "enterprise_en": "Can you help me understand who in the organization has the authority to approve an engagement of this size? Is there a committee or an internal process made up of several parties or stakeholders?", "sme_he": "האם אני מבין נכון, בארגון שלכם ההחלטה מתקבלת אצל המנכ\"ל? הבעלים?", "sme_en": "Do I understand correctly that in your organization the decision is made by the CEO? The owner?"},
+    {"id": "need", "letter": "N", "he": "צורך", "en": "Need", "enterprise_he": "איזו מחלקה/חטיבה בארגון כואבת את הבעיה/צורך? מי קהל המשתמשים והאם הוא בהלימה בעלי עניין/תקציב/חטיבה בארגון?", "enterprise_en": "Which department or division in the organization feels the problem or the need? Who are the users, and do they line up with the stakeholders, the budget and the division?", "sme_he": "יש צורך למוצר/פתרון? איפה אתם חווים אותו?", "sme_en": "Is there a need for the product or the solution? Where do you experience it?"},
+    {"id": "timeline", "letter": "T", "he": "לוח זמנים", "en": "Timeline", "enterprise_he": "מה הם קבועי הזמן והשלבים בתהליך הרכש? האם יש דחיפות/התנגשות קאלנדרית של מעבר בין תקציב פעילות שנתי", "enterprise_en": "What are the time constants and the stages of the procurement process? Is there urgency, or a calendar clash around the move from one annual budget to the next?", "sme_he": "למה דווקא עכשיו? מה הטריגר (משבר, רגולציה, מתחרה, יעד רבעוני, מגמה) שגורם להם לחפש פתרון כרגע?", "sme_en": "Why now? What is the trigger (a crisis, regulation, a competitor, a quarterly target, a trend) that makes them look for a solution at this moment?"}
+  ],
+  "questions": {
+    "need": [
+      {"id": "N1", "he": "תיארת אתגר מעניין. מה קורה אם לא פותרים את הבעיה הזו בחצי השנה הקרובה?", "en": "You described an interesting challenge. What happens if this problem is not solved in the next six months?"},
+      {"id": "N2", "he": "כדי להבין טוב יותר, איך אתם מבצעים את התהליך היום? מה ניסיתם בעבר שלא עבד?", "en": "To understand better, how do you handle this process today? What have you tried in the past that did not work?"},
+      {"id": "N3", "he": "תוכל לכמת לי את הבעיה? כמה שעות עבודה/כסף זה עולה לכם?", "en": "Can you quantify the problem for me? How many work hours, or how much money, does it cost you?"}
+    ],
+    "authority": [
+      {"id": "A1", "he": "זה נשמע שאתה מוביל את התחום בארגון. מי עוד יושפע מהטמעת פתרון כזה?", "en": "It sounds like you lead this area in the organization. Who else would be affected by rolling out a solution like this?"},
+      {"id": "A2", "he": "בארגונים דומים, לרוב גם מנהל הכספים/IT מעורבים. איך המבנה עובד אצלכם?", "en": "In similar organizations, finance or IT is usually involved too. How does the structure work for you?"},
+      {"id": "A3", "he": "מה תהיה הגדרת ה'הצלחה' עבורך אישית בסוף התהליך?", "en": "What would 'success' mean for you personally at the end of the process?"}
+    ],
+    "budget": [
+      {"id": "B1", "he": "איך פתרונות טכנולוגיים חדשים מאושרים אצלכם בדרך כלל? (תקציב חדשנות? מחלקתי? IT?)", "en": "How do new technology solutions usually get approved at your company? (An innovation budget? A departmental one? IT?)"},
+      {"id": "B2", "he": "בהנחה שיש התאמה, האם יש לכם איש צוות שיוכל להקדיש שעתיים בשבוע לטובת הרצת הפיילוט?", "en": "Assuming there is a fit, do you have a team member who could give two hours a week to running the pilot?"},
+      {"id": "B3", "he": "על אילו פתרונות אחרים אתם מוציאים כסף היום כדי לפתור את הבעיה?", "en": "Which other solutions do you spend money on today to solve the problem?"}
+    ],
+    "timeline": [
+      {"id": "T1", "he": "מהם היעדים המרכזיים של הצוות לרבעון הקרוב ואיך הפתרון הזה מתחבר אליהם?", "en": "What are the team's main goals for the coming quarter, and how does this solution connect to them?"},
+      {"id": "T2", "he": "האם יש אירוע קרוב (כנס, השקה, ביקורת) שהופך את הטיפול בזה לדחוף?", "en": "Is there an upcoming event (a conference, a launch, an audit) that makes dealing with this urgent?"}
+    ]
+  },
+  "signals": [
+    {"id": "vitamin", "letter": "need", "he": "הכאב הוא \"ויטמין\" ולא \"משכך כאבים\"", "en": "The pain is a \"vitamin\" and not a \"painkiller\"", "ask_he": "מה קורה אצל הלקוח אם הוא לא פותר את זה בחצי השנה הקרובה?", "ask_en": "What happens at the customer if they do not solve this in the next six months?"},
+    {"id": "no_number", "letter": "need", "he": "הלקוח לא יודע לכמת את הכאב", "en": "The customer cannot put a number on the pain", "ask_he": "איזה מספר הלקוח עצמו נתן: שעות, כסף או סיכון?", "ask_en": "Which number did the customer give: hours, money or risk?"},
+    {"id": "no_decider", "letter": "authority", "he": "מי שמולך לא מחליט, ולא מכניס את מי שכן", "en": "The person in front of you does not decide, and does not bring in the one who does", "ask_he": "מי עוד צריך להגיד כן, ומתי פוגשים אותו?", "ask_en": "Who else has to say yes, and when do you meet them?"},
+    {"id": "no_trigger", "letter": "timeline", "he": "הנושא נמוך בסדר העדיפויות, ואין טריגר", "en": "The matter is low on the list of priorities, and there is no trigger", "ask_he": "למה דווקא עכשיו, ומה היעד של הלקוח לרבעון?", "ask_en": "Why now, and what is the customer's goal for the quarter?"},
+    {"id": "no_resources", "letter": "budget", "he": "אין משאבים להוכחת הערך: איש צוות, דאטה או זמן", "en": "There are no resources for the Proof of Value: a team member, data or time", "ask_he": "מי אצל הלקוח מקדיש לזה שעתיים בשבוע?", "ask_en": "Who at the customer gives this two hours a week?"}
+  ],
+  "postmortem": [
+    {"id": "need", "he": "מה היה הכאב העיקרי שזיהיתי (N)?", "en": "What was the main Pain I identified (N)?"},
+    {"id": "authority", "he": "מי האלוף שדיברתי איתו, ומי עוד מעורב (A)?", "en": "Who is the Champion I spoke with, and who else is involved (A)?"},
+    {"id": "budget", "he": "אילו משאבים יידרשו להוכחת הערך (B)?", "en": "What resources will the pilot require (B)?"},
+    {"id": "timeline", "he": "מה הדחיפות, ומה הצעד הבא (T)?", "en": "What is the urgency, and what is the Next Step (T)?"},
+    {"id": "confidence", "he": "ציון ביטחון מ-1 עד 5: מה הסיכוי שהליד יבשיל להוכחת ערך?", "en": "Confidence score (1-5): How likely is this lead to mature into a pilot?"}
+  ],
+  "reminders": [
+    {"id": "flow", "he": "השיחה צריכה לזרום: לא משתמשים ב-BANT כרשימת מכולת.", "en": "The conversation should flow: BANT is not a grocery list."},
+    {"id": "listen", "he": "הלקוח מדבר רוב הזמן, ואתם רושמים.", "en": "The customer talks most of the time, and you take notes."},
+    {"id": "focus", "he": "מציגים רק את מה שפותר את הכאב שעלה בשיחה, ולא רצים על כל המצגת.", "en": "Show only what solves the pain that came up in the call, and do not run through the whole deck."},
+    {"id": "anchor", "he": "קובעים עוגן להמשך לפני שהשיחה נגמרת.", "en": "Set an anchor for what comes next before the call ends."},
+    {"id": "goal", "he": "המטרה היא סינון מהיר או הסכמה מבוססת, Fast No או Qualified Yes, ולא רק לסגור עסקה.", "en": "The goal is a fast no or a qualified yes, not only closing a deal."}
+  ],
+  "shared_with_bizdev_cbo": ["frame", "questions", "signals", "postmortem", "reminders"],
+  "letters": [
+    {"id": "need", "letter": "N", "he": "צורך", "en": "Need"},
+    {"id": "authority", "letter": "A", "he": "סמכות", "en": "Authority"},
+    {"id": "budget", "letter": "B", "he": "תקציב", "en": "Budget"},
+    {"id": "timeline", "letter": "T", "he": "לוח זמנים", "en": "Timeline"}
+  ],
+  "levels": [
+    {"id": "0", "he": "אין מידע", "en": "Nothing known"},
+    {"id": "1", "he": "השערה של המייסד", "en": "The founder's hypothesis"},
+    {"id": "2", "he": "הלקוח אמר", "en": "The customer said"},
+    {"id": "3", "he": "הלקוח נתן: מספר, שם, תאריך או מעשה", "en": "The customer gave: a number, a name, a date or a deed"}
+  ],
+  "bases": [
+    {"id": "hypothesis", "he": "השערה של המייסד", "en": "The founder's hypothesis"},
+    {"id": "customer", "he": "מהלקוח", "en": "From the customer"}
+  ],
+  "directions": [
+    {"id": "supports", "he": "תומכת", "en": "Supports"},
+    {"id": "contradicts", "he": "סותרת", "en": "Contradicts"}
+  ],
+  "relations": [
+    {"id": "customer", "scored": true, "he": "לקוח", "en": "Customer"},
+    {"id": "investor", "scored": false, "he": "משקיע", "en": "Investor"},
+    {"id": "partner", "scored": false, "he": "שותף או מפיץ", "en": "Partner or distributor"},
+    {"id": "other", "scored": false, "he": "אחר", "en": "Other"}
+  ],
+  "signs": [
+    {"id": "need_felt", "letter": "need", "level": 2, "types": ["sme", "enterprise"], "questions": ["frame"], "he": "הלקוח תיאר את הבעיה במילים שלו, ואיפה היא מורגשת", "en": "The customer described the problem in their own words, and where it is felt"},
+    {"id": "need_today", "letter": "need", "level": 2, "types": ["sme", "enterprise"], "questions": ["N2"], "he": "איך הם מבצעים את התהליך היום, ומה ניסו שלא עבד", "en": "How they handle the process today, and what they tried that did not work"},
+    {"id": "need_consequence", "letter": "need", "level": 2, "types": ["sme", "enterprise"], "questions": ["N1"], "signal": "vitamin", "he": "מה קורה אצל הלקוח אם הבעיה לא נפתרת בחצי השנה הקרובה", "en": "What happens at the customer if the problem is not solved in the next six months"},
+    {"id": "need_number", "letter": "need", "level": 3, "needs_value": true, "types": ["sme", "enterprise"], "questions": ["N3"], "signal": "no_number", "he": "הלקוח כימת את הכאב: שעות, כסף או סיכון", "en": "The customer put a number on the pain: hours, money or risk"},
+    {"id": "need_users", "letter": "need", "level": 2, "types": ["enterprise"], "questions": ["frame"], "he": "איזו מחלקה כואבת את הבעיה, ואם המשתמשים, בעלי העניין והתקציב יושבים באותה חטיבה", "en": "Which department feels the problem, and whether the users, the stakeholders and the budget sit in the same division"},
+    {"id": "authority_decider", "letter": "authority", "level": 3, "needs_value": true, "types": ["sme", "enterprise"], "questions": ["frame"], "signal": "no_decider", "he": "מי מחליט או מאשר, בשם או בתפקיד", "en": "Who decides or approves, by name or by role"},
+    {"id": "authority_process", "letter": "authority", "level": 2, "types": ["enterprise"], "questions": ["frame"], "he": "אם יש ועדה או תהליך אישור פנימי, ומאיזה סכום", "en": "Whether there is a committee or an internal approval process, and from which amount"},
+    {"id": "authority_others", "letter": "authority", "level": 2, "types": ["sme", "enterprise"], "questions": ["A1", "A2"], "he": "מי עוד יושפע מהפתרון או מעורב בהחלטה", "en": "Who else is affected by the solution or involved in the decision"},
+    {"id": "authority_champion", "letter": "authority", "level": 2, "types": ["sme", "enterprise"], "questions": ["A3"], "he": "מה תהיה הצלחה עבור האלוף באופן אישי", "en": "What success would mean for the champion personally"},
+    {"id": "authority_met", "letter": "authority", "level": 3, "needs_value": true, "types": ["sme", "enterprise"], "questions": [], "he": "מקבל ההחלטה השתתף בשיחה, או שהאלוף הכניס בעל עניין נוסף", "en": "The decision maker took part in a call, or the champion brought in another stakeholder"},
+    {"id": "budget_mechanism", "letter": "budget", "level": 2, "types": ["sme", "enterprise"], "questions": ["B1"], "he": "איך מאושרים אצלם פתרונות טכנולוגיים חדשים, ומאיזה תקציב", "en": "How new technology solutions get approved there, and from which budget"},
+    {"id": "budget_spend", "letter": "budget", "level": 2, "types": ["sme", "enterprise"], "questions": ["B3"], "he": "על אילו פתרונות הם מוציאים כסף היום כדי לפתור את הבעיה", "en": "Which solutions they spend money on today to solve the problem"},
+    {"id": "budget_resources", "letter": "budget", "level": 3, "needs_value": true, "types": ["sme", "enterprise"], "questions": ["B2", "frame:sme"], "signal": "no_resources", "he": "הוקצו משאבים להוכחת הערך: איש צוות, דאטה או זמן", "en": "Resources were allocated to the Proof of Value: a team member, data or time"},
+    {"id": "budget_approved", "letter": "budget", "level": 3, "needs_value": true, "types": ["enterprise"], "questions": ["frame"], "he": "יש תקציב רכש מאושר", "en": "There is an approved procurement budget"},
+    {"id": "timeline_trigger", "letter": "timeline", "level": 2, "types": ["sme", "enterprise"], "questions": ["frame:sme"], "signal": "no_trigger", "he": "למה דווקא עכשיו, ומה הטריגר", "en": "Why now, and what the trigger is"},
+    {"id": "timeline_goals", "letter": "timeline", "level": 2, "types": ["sme", "enterprise"], "questions": ["T1"], "he": "היעדים של הצוות לרבעון הקרוב, ואיך הפתרון מתחבר אליהם", "en": "The team's goals for the coming quarter, and how the solution connects to them"},
+    {"id": "timeline_process", "letter": "timeline", "level": 2, "types": ["enterprise"], "questions": ["frame"], "he": "השלבים והזמנים של תהליך הרכש, ומעבר בין שנות תקציב", "en": "The stages and timing of the procurement process, and the move between budget years"},
+    {"id": "timeline_event", "letter": "timeline", "level": 3, "needs_value": true, "types": ["sme", "enterprise"], "questions": ["T2"], "he": "אירוע קרוב עם תאריך: כנס, השקה או ביקורת", "en": "A coming event with a date: a conference, a launch or an audit"},
+    {"id": "timeline_next", "letter": "timeline", "level": 3, "needs_value": true, "types": ["sme", "enterprise"], "questions": [], "he": "סוכם צעד הבא עם תאריך", "en": "A next step with a date was agreed"}
+  ],
+  "advice": [
+    {"id": "deepen", "he": "הכיוון שעולה מהראיות: להעמיק בגילוי לפני שמקדמים.", "en": "Where the evidence points: go deeper in discovery before moving forward."},
+    {"id": "advance", "he": "הכיוון שעולה מהראיות: יש בסיס לדבר עם הלקוח על הוכחת ערך.", "en": "Where the evidence points: there is a basis to talk with the customer about a Proof of Value."},
+    {"id": "consider_release", "he": "הכיוון שעולה מהראיות: כדאי לשקול אם לשחרר את הליד או לדחות אותו, ולחזור אליו במועד אחר.", "en": "Where the evidence points: it is worth weighing whether to release this lead or defer it, and come back to it at another time."}
+  ],
+  "advice_rows": [
+    {"id": "need_against", "gives": "consider_release", "when": [{"path": "need_contradicted", "op": "eq", "value": true}, {"path": "need", "op": "lt", "value": 2}]},
+    {"id": "two_against", "gives": "consider_release", "when": [{"path": "contradicted", "op": "gte", "value": 2}]},
+    {"id": "enough", "gives": "advance", "when": [{"path": "total", "op": "gte", "value": 8}, {"path": "need", "op": "gte", "value": 2}, {"path": "contradicted", "op": "eq", "value": 0}]},
+    {"id": "otherwise", "gives": "deepen", "when": []}
+  ],
+  "advice_frame": {"only_he": "זו המלצה בלבד. היא נשענת רק על מה שנרשם כאן, וההחלטה שלך.", "only_en": "This is a recommendation only. It rests only on what was recorded here, and the decision is yours.", "counter_he": "מה ידוע לך על הליד הזה שהציון לא יודע?", "counter_en": "What do you know about this lead that the score does not?"},
+  "blind_spots": [
+    {"id": "heard", "he": "המנוע לא שמע את השיחה. הוא רואה רק את מה שנרשם.", "en": "The engine did not hear the call. It sees only what was recorded."},
+    {"id": "true", "he": "המנוע לא יודע אם מה שהלקוח אמר נכון, ואם זה נכון גם היום.", "en": "The engine cannot know whether what the customer said is true, or still true today."},
+    {"id": "context", "he": "המנוע לא מכיר את השוק שלך, את הקשר האישי עם הליד ואת מה שלא נאמר במילים.", "en": "The engine does not know your market, your personal tie with the lead, or what was not said in words."},
+    {"id": "polite", "he": "ציון נמוך יכול להיות ליד טוב שעוד לא נשאל, וציון גבוה יכול להיות לקוח מנומס.", "en": "A low score can be a good lead that has not been asked yet, and a high score can be a polite customer."}
+  ],
+  "decisions": [
+    {"id": "go_on", "fits": ["deepen"], "he": "ממשיכים בגילוי", "en": "Go on with discovery"},
+    {"id": "pov", "fits": ["advance"], "he": "מקדמים להוכחת ערך", "en": "Move to a Proof of Value"},
+    {"id": "released", "fits": ["consider_release"], "he": "משחררים את הליד", "en": "Release the lead"},
+    {"id": "deferred", "fits": ["consider_release"], "he": "דוחים וחוזרים במועד אחר", "en": "Defer and come back later"}
+  ],
+  "verdict_words": {
+    "he": ["חייב", "חייבים", "חובה", "אסור", "פסול", "לפסול", "בוודאות", "ודאי", "אין ספק", "תמיד", "לעולם"],
+    "en": ["must", "never", "always", "certainly", "definitely", "disqualif", "guarantee", "no doubt"]
+  },
+  "do_not_ask": [
+    {"id": "budget_direct", "instead": "B1", "he": ["מה התקציב שלכם", "מה התקציב שלך", "מה התקציב", "כמה תקציב יש"], "en": ["what is your budget", "what's your budget", "whats your budget", "how much budget do you have"]}
+  ],
+  "settings": {"stale_days": 60, "quote_min_chars": 12, "gap_alert": 2, "band_step": 3},
+  "rules": {
+    "score": [
+      {"code": "need_gate", "severity": "note", "params": {"total": "total", "need": "need"}, "when": [{"path": "total", "op": "gte", "value": 8}, {"path": "need", "op": "lt", "value": 2}]},
+      {"code": "nothing_recorded", "severity": "ask", "when": [{"path": "items", "op": "eq", "value": 0}]},
+      {"code": "no_confidence", "severity": "ask", "when": [{"path": "items", "op": "gt", "value": 0}, {"path": "confidence", "op": "missing"}]},
+      {"code": "optimism_gap", "severity": "ask", "params": {"confidence": "confidence", "band": "band", "total": "total"}, "when": [{"path": "gap", "op": "gte", "value_path": "gap_alert"}]},
+      {"code": "caution_gap", "severity": "note", "params": {"confidence": "confidence", "band": "band", "total": "total"}, "when": [{"path": "gap_down", "op": "gte", "value_path": "gap_alert"}]},
+      {"code": "evidence_stale", "severity": "note", "params": {"letters": "stale_names", "days": "stale_days"}, "when": [{"path": "stale_names", "op": "exists"}]},
+      {"code": "from_memory_only", "severity": "note", "params": {"letters": "unverified_names"}, "when": [{"path": "unverified_names", "op": "exists"}]}
+    ],
+    "evidence": [
+      {"code": "value_missing", "severity": "ask", "params": {"sign": "sign_name"}, "when": [{"path": "wants_value", "op": "eq", "value": true}]},
+      {"code": "from_memory", "severity": "note", "when": [{"path": "basis", "op": "eq", "value": "customer"}, {"path": "verified", "op": "eq", "value": false}]},
+      {"code": "answered_no", "severity": "note", "params": {"sign": "sign_name"}, "when": [{"path": "direction", "op": "eq", "value": "contradicts"}]}
+    ],
+    "decide": [
+      {"code": "decision_differs", "severity": "note", "params": {"decision": "decision_name", "advice": "advice_name"}, "when": [{"path": "fits", "op": "eq", "value": false}]},
+      {"code": "decision_recorded", "severity": "note", "params": {"decision": "decision_name"}, "when": [{"path": "fits", "op": "eq", "value": true}]}
+    ],
+    "relation": [
+      {"code": "not_a_customer", "severity": "stop", "params": {"name": "name", "relation": "relation_name"}, "when": [{"path": "scored", "op": "eq", "value": false}]}
+    ]
+  },
+  "forms": {
+    "evidence": {"shape": "list", "path": "bant.evidence", "prefix": "E", "stdin": "quote", "fields": {"sign": {"choice": "signs", "required": true}, "basis": {"choice": "bases", "required": true}, "direction": {"choice": "directions"}, "date": {"date": true, "required": true}, "value": {}, "gave": {"choices": "currencies"}, "from": {}, "quote": {}}},
+    "decide": {"shape": "list", "path": "bant.decisions", "prefix": "K", "fields": {"kind": {"choice": "decisions", "required": true}, "note": {}}}
+  }
+}

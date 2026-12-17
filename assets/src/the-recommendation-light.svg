@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F7F4EC"/><stop offset="1" stop-color="#EFEADD"/>
+  </linearGradient>
+  <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+    <path d="M1 1 L11 6 L1 11" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+</defs>
+<rect width="1600" height="400" fill="url(#bg)"/>
+<rect x="96" y="44" width="690" height="280" rx="18" fill="#FFFFFF" fill-opacity="0.9" stroke="#14213D" stroke-opacity="0.55" stroke-width="2"/>
+<text x="126" y="88" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">the recommendation</text>
+<rect x="546" y="62" width="214" height="36" rx="18" fill="#F2B134" fill-opacity="0.16" stroke="#F2B134" stroke-width="2"/>
+<text x="653.0" y="86" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#14213D" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">a recommendation only</text>
+<text x="126" y="140" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">go deeper in discovery before moving forward</text>
+<circle cx="142" cy="186" r="15" fill="#F2B134" fill-opacity="1.0"/>
+<text x="142" y="193" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">1</text>
+<text x="172" y="193" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="500" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">what it rests on</text>
+<circle cx="142" cy="230" r="15" fill="#F2B134" fill-opacity="1.0"/>
+<text x="142" y="237" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">2</text>
+<text x="172" y="237" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="500" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">what the engine does not see</text>
+<circle cx="142" cy="274" r="15" fill="#F2B134" fill-opacity="1.0"/>
+<text x="142" y="281" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">3</text>
+<text x="172" y="281" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="500" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">a question back to you</text>
+<text x="441" y="362" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#5C6B8A" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">never alone: three things go with it</text>
+<rect x="846" y="44" width="686" height="280" rx="18" fill="#FFFFFF" fill-opacity="0.9" stroke="#14213D" stroke-opacity="0.55" stroke-width="2"/>
+<text x="876" y="88" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">your decision</text>
+<circle cx="892" cy="140" r="11" fill="none" stroke="#14213D" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="920" y="147" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#14213D" fill-opacity="0.6" text-anchor="start" letter-spacing="0">go on with discovery</text>
+<text x="1502" y="147" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#5C6B8A" fill-opacity="1.0" text-anchor="end" letter-spacing="0">recommended</text>
+<circle cx="892" cy="196" r="11" fill="#3FB27F" fill-opacity="1.0"/>
+<text x="920" y="203" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">move to a Proof of Value</text>
+<text x="1502" y="203" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#5C6B8A" fill-opacity="1.0" text-anchor="end" letter-spacing="0">yours, recorded</text>
+<circle cx="892" cy="252" r="11" fill="none" stroke="#14213D" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="920" y="259" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#14213D" fill-opacity="0.6" text-anchor="start" letter-spacing="0">release, or defer and come back</text>
+<text x="1189" y="362" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#5C6B8A" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">the founder decides, also against the score</text>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "commands": 25,
+  "guide_sections": 12,
+  "guides": 2,
+  "mandatory_questions": 4,
+  "questions": 7,
+  "rules": 18,
+  "signs": 19,
+  "skill_count": 1,
+  "skills": {
+    "bant-qualification-coach": {
+      "commands": 25,
+      "mandatory_questions": 4,
+      "questions": 7,
+      "rules": 17,
+      "signs": 19,
+      "skill_md_lines": 138
+    }
+  },
+  "tests": 255
+}

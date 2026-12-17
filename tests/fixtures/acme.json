@@ -1,0 +1,100 @@
+{
+  "schema": "bizdev-cbo/venture@1",
+  "venture": {
+    "name": "Claimly",
+    "customer_type": "enterprise"
+  },
+  "pricing": {},
+  "leads": [
+    {
+      "id": "L1",
+      "name": "Acme Insurance",
+      "customer_type": "enterprise",
+      "channel": "event",
+      "source": "cold",
+      "created": "2026-12-17",
+      "stage": "listed",
+      "history": [
+        {
+          "stage": "listed",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "bant": {
+    "evidence": [
+      {
+        "id": "E1",
+        "sign": "need_number",
+        "basis": "customer",
+        "date": "2026-12-10",
+        "value": "12 hours a week",
+        "from": "acme-call.txt",
+        "direction": "supports",
+        "quote": "We lose about twelve hours a week keying claims in by hand.",
+        "lead": "L1",
+        "letter": "need",
+        "verified": true,
+        "created": "2026-12-17"
+      },
+      {
+        "id": "E2",
+        "sign": "authority_others",
+        "basis": "customer",
+        "date": "2026-12-10",
+        "from": "acme-call.txt",
+        "direction": "supports",
+        "quote": "Finance and IT both have to sign off on a new system.",
+        "lead": "L1",
+        "letter": "authority",
+        "verified": true,
+        "created": "2026-12-17"
+      },
+      {
+        "id": "E3",
+        "sign": "budget_approved",
+        "basis": "customer",
+        "direction": "contradicts",
+        "date": "2026-12-10",
+        "from": "acme-call.txt",
+        "quote": "There is no budget line for this before the next fiscal year.",
+        "lead": "L1",
+        "letter": "budget",
+        "verified": true,
+        "created": "2026-12-17"
+      },
+      {
+        "id": "E4",
+        "sign": "timeline_trigger",
+        "basis": "hypothesis",
+        "date": "2026-12-11",
+        "direction": "supports",
+        "quote": "A new regulation in the second quarter probably pushes them to act.",
+        "lead": "L1",
+        "letter": "timeline",
+        "verified": false,
+        "created": "2026-12-17"
+      }
+    ],
+    "confidence": {
+      "L1": {
+        "value": 4,
+        "date": "2026-12-17"
+      }
+    },
+    "decisions": [
+      {
+        "id": "K1",
+        "kind": "pov",
+        "note": "Dana offered to bring the CFO to the next call",
+        "lead": "L1",
+        "date": "2026-12-17",
+        "advice": "deepen",
+        "code": "N3 A2 B0- T1",
+        "total": 6,
+        "created": "2026-12-17"
+      }
+    ]
+  }
+}

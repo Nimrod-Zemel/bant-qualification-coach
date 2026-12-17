@@ -1,0 +1,84 @@
+{
+  "skill": "bant-qualification-coach",
+  "origin": "The author's guide as a PDF, V3 of 28 December 2025, received on 28 November 2026. The reading copy was typed from it on 30 November 2026 for the bizdev-cbo repository and copied here on 17 December 2026.",
+  "reading_copy": "sales-guide.he.md",
+  "sections": [
+    {
+      "heading": "הקדמה",
+      "status": "reference",
+      "where": [
+        "file:references/method.md"
+      ]
+    },
+    {
+      "heading": "פרק 1: התאמת הגישה לסיטואציה",
+      "status": "engine",
+      "where": [
+        "shared:customer_types",
+        "table:signs",
+        "command:signs",
+        "command:questions",
+        "file:references/method.md"
+      ],
+      "note": "The customer type picks which signs and which questions apply to a lead. The approach by the stage of the venture is held in the routing skill of the bizdev-cbo repository, not here."
+    },
+    {
+      "heading": "פרק 2: מסגרת העבודה – B.A.N.T",
+      "status": "engine",
+      "where": [
+        "table:frame",
+        "table:letters",
+        "table:signs",
+        "table:signals",
+        "command:questions",
+        "command:score",
+        "command:gaps",
+        "command:signals"
+      ]
+    },
+    {
+      "heading": "פרק 3: בנק שאלות B.A.N.T לניהול השיחה",
+      "status": "engine",
+      "where": [
+        "table:questions",
+        "command:questions",
+        "command:ask"
+      ]
+    },
+    {
+      "heading": "פרק 4: טקטיקת מכירה \"קואליציונית\" לארגוני Enterprise",
+      "status": "out_of_scope",
+      "note": "This chapter belongs to another skill of the same author, in the bizdev-cbo repository: coalition-selling. Nothing of it is held here."
+    },
+    {
+      "heading": "פרק 5: מכירה סימביוטית – שימוש בצוות (Team Selling)",
+      "status": "out_of_scope",
+      "note": "This chapter belongs to another skill of the same author, in the bizdev-cbo repository: sales-call. Nothing of it is held here."
+    },
+    {
+      "heading": "פרק 6: טיפים לניהול השיחה – מבנה מומלץ",
+      "status": "engine",
+      "where": [
+        "table:reminders",
+        "command:reminders",
+        "command:ask"
+      ],
+      "note": "The reminders on how to run the conversation are held here and printed with the next question. The four parts of a call and their timing are held in the sales-call skill of the bizdev-cbo repository."
+    }
+  ],
+  "verbatim": [
+    {
+      "table": "frame",
+      "fields": [
+        "sme_he",
+        "enterprise_he"
+      ]
+    },
+    {
+      "table": "questions",
+      "fields": [
+        "he"
+      ]
+    }
+  ]
+}

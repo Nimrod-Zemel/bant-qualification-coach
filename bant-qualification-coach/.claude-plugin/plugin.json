@@ -1,0 +1,21 @@
+{
+  "name": "bant-qualification-coach",
+  "version": "0.1.0",
+  "description": "BANT qualification coach for early-stage founders, built on Dan Launchpad's BANT guide. Scores each sales lead on Budget, Authority, Need and Timing from evidence, tells you what is missing, and picks the next question to ask. It interviews first, computes in code and gives a recommendation only: the founder decides.",
+  "author": {
+    "name": "Nimrod Zemel",
+    "url": "https://github.com/Nimrod-Zemel"
+  },
+  "homepage": "https://github.com/Nimrod-Zemel/bant-qualification-coach",
+  "repository": "https://github.com/Nimrod-Zemel/bant-qualification-coach",
+  "license": "Apache-2.0",
+  "keywords": [
+    "bant",
+    "sales",
+    "lead-qualification",
+    "founders",
+    "pre-seed",
+    "discovery",
+    "proof-of-value"
+  ]
+}

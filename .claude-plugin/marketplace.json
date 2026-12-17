@@ -1,0 +1,17 @@
+{
+  "name": "bant-qualification-coach",
+  "owner": {
+    "name": "Nimrod Zemel"
+  },
+  "metadata": {
+    "description": "A BANT qualification coach for early-stage founders.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "bant-qualification-coach",
+      "source": "./bant-qualification-coach",
+      "description": "Scores each sales lead on Budget, Authority, Need and Timing from evidence, says what is missing and picks the next question to ask. A recommendation only: the founder decides."
+    }
+  ]
+}

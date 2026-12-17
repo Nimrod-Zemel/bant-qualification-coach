@@ -1,0 +1,8 @@
+An invented call, written for the tests. No real company or person is in it.
+
+Founder: Thanks for the time. I would love to hear from you first: how do claims get handled today?
+Dana (Head of Claims): Everything arrives as scanned forms. We lose about twelve hours a week keying claims in by hand.
+Founder: Who else would be affected if that changed?
+Dana (Head of Claims): Finance and IT both have to sign off on a new system.
+Founder: And how do new solutions usually get approved?
+Dana (Head of Claims): There is no budget line for this before the next fiscal year.

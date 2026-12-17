@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "sides": [
+    "lead",
+    "evidence",
+    "estimate"
+  ],
+  "questions": [
+    {
+      "id": "B01",
+      "side": "lead",
+      "level": 1,
+      "feeds": "leads",
+      "he": "מי הליד: איזו חברה, ועם מי דיברתם?",
+      "en": "Who is the lead: which company, and whom did you talk to?",
+      "why_he": "הציון נבנה לליד מסוים, מהדברים שאדם מסוים אמר.",
+      "why_en": "The score is built for one lead, from what a specific person said."
+    },
+    {
+      "id": "B02",
+      "side": "lead",
+      "level": 1,
+      "feeds": "leads",
+      "he": "זה לקוח קטן, שבו המנכ\"ל או הבעלים מחליט לבד, או ארגון גדול עם כמה מקבלי החלטות?",
+      "en": "Is this a small customer, where the CEO or the owner decides alone, or a large organization with several decision makers?",
+      "why_he": "סוג הלקוח קובע אילו סימנים ואילו שאלות חלים על הליד.",
+      "why_en": "The customer type sets which signs and which questions apply to the lead.",
+      "set": "venture.customer_type=sme|enterprise"
+    },
+    {
+      "id": "B03",
+      "side": "lead",
+      "level": 1,
+      "feeds": "bant.relations",
+      "he": "האם זה לקוח, או משקיע, שותף או מפיץ?",
+      "en": "Is this a customer, or an investor, a partner or a distributor?",
+      "why_he": "מסגרת BANT נועדה ללקוחות. למשקיע ולשותף המנוע לא מחשב ציון.",
+      "why_en": "BANT is for customers. For an investor or a partner the engine works out no score."
+    },
+    {
+      "id": "B04",
+      "side": "evidence",
+      "level": 1,
+      "feeds": "bant.evidence",
+      "he": "מה יש לך מהשיחות עם הליד: תמלול, סיכום כתוב, או רק מה שנשאר בזיכרון?",
+      "en": "What do you have from the conversations with the lead: a transcript, a written summary, or only what you remember?",
+      "why_he": "ציטוט מתמלול או מסיכום נבדק מול המקור. מה שנרשם מהזיכרון מסומן כך.",
+      "why_en": "A quote from a transcript or a summary is checked against the source. What is recorded from memory is marked as such."
+    },
+    {
+      "id": "B05",
+      "side": "evidence",
+      "level": 2,
+      "feeds": "bant.evidence",
+      "he": "מה הלקוח נתן עד עכשיו: זמן, משאבים, מוניטין או כסף?",
+      "en": "What has the customer given so far: time, resources, reputation or money?",
+      "why_he": "מעשה של הלקוח שוקל יותר ממילים, והוא מה שמעלה אות לרמה 3.",
+      "why_en": "A deed of the customer weighs more than words, and it is what lifts a letter to level 3."
+    },
+    {
+      "id": "B06",
+      "side": "estimate",
+      "level": 2,
+      "feeds": "bant.confidence",
+      "he": "מה ציון הביטחון שלך, מ-1 עד 5, שהליד יבשיל להוכחת ערך?",
+      "en": "What is your own confidence, from 1 to 5, that the lead matures into a Proof of Value?",
+      "why_he": "ההערכה שלך מוצגת ליד הציון המחושב, והפער ביניהם הוא ממצא.",
+      "why_en": "Your estimate is shown beside the computed score, and the gap between them is a finding."
+    },
+    {
+      "id": "B07",
+      "side": "estimate",
+      "level": 3,
+      "feeds": "leads",
+      "he": "מתי הקשר הבא עם הליד, ומה המטרה שלו?",
+      "en": "When is the next contact with the lead, and what is its goal?",
+      "why_he": "השאלה הבאה נבחרת לפי מה שחסר, וכדאי לדעת באיזו שיחה היא תישאל.",
+      "why_en": "The next question is picked by what is missing, and it helps to know in which conversation it will be asked."
+    }
+  ]
+}
