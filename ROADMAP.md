@@ -18,7 +18,8 @@ Version 0.1.0, of 17 December 2026.
 1. **The author's rulings on the defaults.** Where the guide leaves a question open, the build chose a number or a wording. Each one is listed in `docs/ASSUMPTIONS.he.md`.
 2. **A run with a model.** The scenarios in `evals/`, written and not run, and one session from a transcript to a decision.
 3. **Real cases.** Three to five anonymized leads from the author, as tests of the engine.
-4. **A release file and an icon.** The plugin file is built from a clone today.
+4. **A place in BizDev CBO.** That package now takes a guest skill as the same folder in both repositories, with a check of its own. Whether this skill joins it that way is the author's decision.
+5. **A release file and an icon.** The plugin file is built from a clone today.
 
 ## Later
 

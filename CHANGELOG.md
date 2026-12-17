@@ -28,7 +28,7 @@ Checked on every push:
 - Mutation tests: the engine and the shared core are changed in one small way at a time, and a test must notice. The changes that make no real difference are listed, with the reason, in `tools/mutants_accepted.json`.
 - The BANT tables are the same here and in bizdev-cbo.
 
-Checked by hand for this version: `claude plugin validate` on the marketplace and on the plugin, the suite on Python 3.9, 3.11, 3.12 and 3.13, the pictures as files, and the engine on an invented lead from a venture file through evidence, score, question, decision, card and board. The mutation run of this version made 666 changes: 665 were noticed by a test, 1 is recorded as making no difference, and none survived.
+Checked by hand for this version: `claude plugin validate` on the marketplace and on the plugin, the suite on Python 3.9, 3.11, 3.12 and 3.13, the pictures as files, and the engine on an invented lead from a venture file through evidence, score, question, decision, card and board. One venture file was written by the sales-call skill of bizdev-cbo 0.4.0, with a lead and a call review, then scored here with the confidence score of that review, and read again there. The mutation run of this version made 666 changes: 665 were noticed by a test, 1 is recorded as making no difference, and none survived.
 
 Not checked:
 
@@ -38,6 +38,7 @@ Not checked:
 - Founders reading a card.
 - The scenarios in `evals/` are written and not run.
 - Real cases. The lead in the tests is invented.
-- A venture file written by the skills of bizdev-cbo and then read here in a live session. The two share the core and the schema, and one test reads a call review written in the other skill's format.
+- The other skills of bizdev-cbo beside this one on the same venture file. Only sales-call was tried, once, by hand.
+- The shared core here is the one of bizdev-cbo 0.2.1. The newer core there was not brought over.
 - Windows.
 - The page as GitHub renders it.

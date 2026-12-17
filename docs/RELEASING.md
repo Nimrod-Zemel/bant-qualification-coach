@@ -28,7 +28,7 @@ python3 tools/build.py
 
 A change made here first is typed into `bizdev-cbo/skills/sales-call/data/tables.json` in the other repository, and the check is run again. The signs of this skill quote no text of those tables, and they point at questions by id. After a question is added or removed, `doctor` says which sign points at nothing.
 
-The shared core under `core/` is the same code as in bizdev-cbo. The check reports a file that differs and does not fail on it.
+The shared core under `core/` is a copy of the core of bizdev-cbo at its version 0.2.1. The check reports every core file that differs today and does not fail on it. Bring a newer core over only together with its tests.
 
 ## A new version
 

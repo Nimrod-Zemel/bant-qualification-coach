@@ -105,7 +105,7 @@ A recommendation is never printed alone. The engine attaches the ids of the evid
 
 ## The shared core and the venture file
 
-The core is the same code as in bizdev-cbo: the venture file, the interview engine, findings, rules as data, the ledger of leads, and the command line. The venture file has the same schema, `bizdev-cbo/venture@1`, so a founder who uses both sets of skills keeps one file.
+The core is a copy of the core of bizdev-cbo as it stood at its version 0.2.1: the venture file, the interview engine, findings, rules as data, the ledger of leads, and the command line. The core of bizdev-cbo has moved on since, and what it added there is not needed here. The venture file has the same schema, `bizdev-cbo/venture@1`, so a founder who uses both sets of skills keeps one file.
 
 This skill writes to the section `bant`:
 
@@ -122,7 +122,7 @@ It reads two things it does not write: the list `leads`, which every skill share
 
 ## Two repositories, one BANT
 
-The five guide tables are held here and in the sales-call skill of bizdev-cbo. A founder may install either or both, so each repository is complete without the other, and every change to those tables is made in both. `tools/sync.py --check` compares them against a clone of the other repository, and CI runs it on every push. It reports a difference in the shared core as a note and does not fail on it, because the two repositories are released at different times.
+The five guide tables are held here and in the sales-call skill of bizdev-cbo. A founder may install either or both, so each repository is complete without the other, and every change to those tables is made in both. `tools/sync.py --check` compares them against a clone of the other repository, and CI runs it on every push. It reports a difference in the shared core as a note and does not fail on it, because the two repositories are released at different times. Today the note names four files.
 
 ## Findings and exit codes
 
